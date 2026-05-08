@@ -1,0 +1,16 @@
+{
+    "name": "steamledge/notes-api",
+    "type": "project",
+    "authors": [
+        {
+            "name": "Olajide Eniseyin",
+            "email": "eniseyinolajide@gmail.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "require": {}
+}
